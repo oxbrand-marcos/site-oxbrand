@@ -26,6 +26,82 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'seo-local',
+    metaTitle: 'SEO local: como aparecer no Google na sua região',
+    metaDescription: 'O que é SEO local, por que a home sozinha não ranqueia por bairro e como montar páginas de território, com o case real da Talent Marcenaria.',
+    title: 'SEO local: como fazer a empresa aparecer no Google da própria região',
+    subtitle: 'A home do site não consegue ser a melhor resposta para vinte bairros ao mesmo tempo. Como funciona o SEO local na prática, com números reais de um cliente que saiu de nenhuma posição local para o top 3 em seis bairros.',
+    tag: 'Estratégia & Gestão',
+    breadcrumb: 'Estratégia',
+    dateISO: '2026-11-30',
+    coverAlt: 'SEO local: mapa isométrico de cidade com pinos de localização e resultados de busca conectados por rede luminosa',
+    author: 'Marcos Blaustein',
+    bodyHtml: `
+<p class="lead">Quase toda empresa de serviço tem o mesmo problema no Google: ela aparece quando alguém digita o nome dela, e some quando alguém digita o que ela faz mais o bairro onde está.</p>
+<p><strong>Resposta direta:</strong> SEO local é o conjunto de ações que faz uma empresa aparecer nas buscas com intenção geográfica, do tipo "marcenaria em Moema" ou "contador em Mogi das Cruzes". Ele se apoia em três ativos: o <strong>Perfil da Empresa no Google</strong>, as <strong>páginas de território</strong> no site e a <strong>consistência dos dados cadastrais</strong> espalhados pela internet. Os três precisam existir juntos. Faltando um, os outros dois rendem menos do que poderiam.</p>
+<h2>O erro que trava quase todo site de empresa local</h2>
+<p>O erro é pedir que a home faça tudo. A home recebe a maior parte dos links, é a página mais forte do site, e por isso o Google tende a trazê-la para qualquer busca relacionada à empresa. O dono do negócio olha e acha que está funcionando.</p>
+<p>O problema aparece quando você olha a estabilidade. A home é uma página genérica sobre a empresa inteira, então ela nunca é a melhor resposta para "marcenaria na Vila Galvão". Ela é uma resposta aceitável, e resposta aceitável oscila: aparece na página 1 numa semana, some na outra, volta no mês seguinte.</p>
+<p>Em um diagnóstico que fizemos em setembro de 2026, num cliente de marcenaria de alto padrão, <strong>9 das 13 posições que o site tinha vinham da home</strong>. Todos os termos de bairro caíam nela, e todos oscilavam. Dois termos importantes ranquearam em dois dias seguidos e sumiram do top 100 no terceiro. Não era punição nem erro técnico: era o Google testando uma resposta que não era específica o bastante.</p>
+<h2>Os três ativos do SEO local</h2>
+<h3>1. Perfil da Empresa no Google</h3>
+<p>É o que alimenta o mapa e o bloco de três empresas que aparece acima dos resultados orgânicos. Para busca com intenção local, esse bloco costuma receber mais cliques do que a primeira posição orgânica.</p>
+<p>O que mais pesa ali é diferente do que pesa no site: proximidade de quem busca, categoria principal bem escolhida, avaliações recentes com resposta, fotos atualizadas e horário correto. É um ativo que exige manutenção semanal, não configuração única.</p>
+<h3>2. Páginas de território no site</h3>
+<p>É a parte que quase ninguém faz direito, e é onde está o maior ganho. Em vez de pedir que a home responda por toda a região, você cria uma página por cidade, por região e pelos bairros que importam.</p>
+<p>Isso dá ao Google um destino específico e estável para cada busca, e dá ao visitante algo que a home não dá: a sensação de que a empresa conhece o lugar onde ele mora.</p>
+<h3>3. Consistência dos dados cadastrais</h3>
+<p>Nome, endereço e telefone precisam estar escritos exatamente iguais no site, no Perfil da Empresa e em cada diretório onde a empresa aparece. Divergência entre cadastros enfraquece a confiança do buscador de que aquela empresa é uma só.</p>
+<p>Vale incluir razão social e CNPJ no rodapé do site e nos dados estruturados. É o que permite ao Google ligar o site à empresa registrada, em vez de tratar a marca como um nome solto.</p>
+<h2>Como escrever uma página de bairro sem cair em doorway</h2>
+<p>Aqui mora o risco. Criar vinte páginas iguais trocando o nome do bairro é uma prática que o Google trata explicitamente como spam, chamada de doorway page. Quando ele identifica o padrão, não ignora as páginas: pode derrubar a confiança no site inteiro.</p>
+<p>A diferença entre página de território legítima e doorway não é a quantidade de texto. É se a página responde a algo que só vale para aquele lugar. O método que usamos:</p>
+<ul>
+<li><strong>Parta do tipo de imóvel.</strong> Bairro de prédio antigo com planta larga pede uma conversa diferente de bairro de lançamento compacto. É uma informação verdadeira, específica e útil.</li>
+<li><strong>Parta do tipo de obra.</strong> Condomínio grande tem regra rígida de horário e elevador. Casa não tem limite de elevador e comporta peça maior. São restrições reais que mudam o serviço.</li>
+<li><strong>Responda a objeção daquele cliente.</strong> Se a empresa fica em outra cidade, a página do bairro distante precisa enfrentar isso de frente, e não esconder.</li>
+<li><strong>Use foto de obra da região</strong> quando existir, e legenda que descreva o que a foto mostra.</li>
+<li><strong>Publique FAQ de verdade</strong>, com as perguntas que aquele cliente faz, marcadas como FAQPage nos dados estruturados.</li>
+</ul>
+<p>O teste prático: se você trocar o nome do bairro no texto e ele continuar fazendo sentido, a página é doorway. Se ficar errado, a página é legítima.</p>
+<h2>O case: de nenhuma posição local a top 3 em seis bairros</h2>
+<p>A <a href="https://www.talentmarcenaria.com.br" target="_blank" rel="noopener">Talent Marcenaria</a> é uma marcenaria de alto padrão com fábrica própria em Guarulhos, mais de trinta anos de operação e atendimento em toda a Grande São Paulo. Quando começamos, o site não tinha nenhuma página local e todo termo de bairro caía na home.</p>
+<p>O trabalho foi criar páginas de território em levas, cada uma com texto próprio escrito a partir do tipo de imóvel e do tipo de obra da região. Hoje são vinte e duas páginas de território, entre cidade, região e bairro.</p>
+<p>Os resultados, medidos no SE Ranking em 30 de novembro de 2026:</p>
+<ul>
+<li><a href="https://www.talentmarcenaria.com.br/marcenaria-perdizes" target="_blank" rel="noopener">Marcenaria em Perdizes</a>: 2ª posição</li>
+<li><a href="https://www.talentmarcenaria.com.br/marcenaria-taboao-guarulhos" target="_blank" rel="noopener">Marcenaria no Taboão</a>: 2ª posição</li>
+<li><a href="https://www.talentmarcenaria.com.br/marcenaria-cecap-guarulhos" target="_blank" rel="noopener">Marcenaria na CECAP</a>: 3ª posição</li>
+<li><a href="https://www.talentmarcenaria.com.br/marcenaria-vila-galvao" target="_blank" rel="noopener">Marcenaria na Vila Galvão</a>: 3ª posição</li>
+<li><a href="https://www.talentmarcenaria.com.br/marcenaria-moema" target="_blank" rel="noopener">Marcenaria em Moema</a>: 6ª posição</li>
+<li><a href="https://www.talentmarcenaria.com.br/marcenaria-tatuape" target="_blank" rel="noopener">Marcenaria no Tatuapé</a>: 6ª posição</li>
+</ul>
+<p>E o efeito não ficou só no bairro. A <a href="https://www.talentmarcenaria.com.br/marcenaria-em-guarulhos" target="_blank" rel="noopener">página da cidade de Guarulhos</a> virou a mais produtiva do site, puxando sozinha dezesseis palavras-chave, com "marcenarias guarulhos" em 4º e "marceneiros guarulhos" em 9º, ambos com 410 buscas mensais. No total, 27 dos 48 termos monitorados na cidade estão hoje entre as cem primeiras posições.</p>
+<p>Vale dizer o que ainda não resolvemos, porque case sem a parte difícil não ensina nada: o site tem <strong>zero backlinks</strong>. Isso limita quantas páginas o Google indexa e impede que os termos genéricos de maior volume, como "cozinha sob medida", apareçam. Página de território resolve busca local. Não resolve autoridade de domínio, e nenhuma técnica de site resolve.</p>
+<h2>O que medir, e em que ordem esperar resultado</h2>
+<p>SEO local tem uma ordem de acontecimentos que vale conhecer para não desistir no meio:</p>
+<ul>
+<li><strong>Primeiras semanas:</strong> as páginas novas passam a ser rastreadas e indexadas. O indicador é a contagem de páginas indexadas no Search Console subindo em direção ao total do sitemap.</li>
+<li><strong>Primeiro e segundo mês:</strong> os termos começam a aparecer entre as posições 30 e 100. Parece pouco e é o sinal certo: significa que o Google passou a considerar a página como resposta.</li>
+<li><strong>Do segundo mês em diante:</strong> os termos de bairro sobem para o top 10, normalmente os de menor dificuldade primeiro.</li>
+<li><strong>Em paralelo:</strong> impressões e cliques no Search Console por consulta, que é o que mostra se o título e a descrição estão convencendo.</li>
+</ul>
+<p>Um aviso sobre medição: posição de busca local varia conforme a localização de quem pesquisa. Medir pelo seu próprio navegador, logado e no escritório, não serve. É preciso ferramenta que fixe a localização e acompanhe a mesma palavra no mesmo lugar todo dia.</p>
+<h2>Por onde começar</h2>
+<p>Se a empresa não tem nada disso montado, a ordem que dá mais resultado por hora investida é: primeiro o Perfil da Empresa no Google completo e com avaliações sendo pedidas; depois a página da cidade onde a empresa fica; depois as páginas dos três a cinco bairros que mais geram cliente hoje; e só então os bairros de expansão.</p>
+<p>Começar pelos bairros de expansão é o erro mais comum, porque é o mais animador. O retorno aparece primeiro onde a empresa já tem clientes, obras para fotografar e conhecimento real do lugar.</p>
+<div class="callout"><p>A OxBrand monta a estrutura completa de <a href="/solucoes/seo">SEO</a> para empresas de serviço: Perfil da Empresa no Google, páginas de território, dados estruturados e rastreio de cada contato até o CRM. Veja também como trabalhamos <a href="/blog/como-colocar-empresa-no-google-maps">a presença no Google Maps</a>. Conteúdo atualizado em novembro de 2026.</p></div>
+`,
+    faq: [
+      { q: 'O que é SEO local?', a: 'É o conjunto de ações que faz uma empresa aparecer nas buscas com intenção geográfica, como "marcenaria em Moema" ou "contador em Mogi das Cruzes". Apoia-se em três ativos: Perfil da Empresa no Google, páginas de território no site e consistência dos dados cadastrais na internet.' },
+      { q: 'Preciso criar uma página para cada bairro?', a: 'Não para todos. Vale criar para a cidade, para as regiões e para os bairros que já geram cliente ou que têm volume de busca medido. Página de bairro sem conteúdo próprio, só trocando o nome, é tratada como doorway pelo Google e prejudica o site inteiro.' },
+      { q: 'Quanto tempo o SEO local leva para dar resultado?', a: 'As páginas costumam ser indexadas em semanas e começam a aparecer entre as posições 30 e 100 no primeiro ou segundo mês. A subida para o top 10 em termos de bairro normalmente acontece do segundo mês em diante, começando pelos de menor dificuldade.' },
+      { q: 'SEO local funciona sem backlinks?', a: 'Funciona para termos de bairro, que são menos disputados, como mostra o case citado nesta matéria. Mas a falta de backlinks limita quantas páginas o Google indexa e impede que os termos genéricos de maior volume ranqueiem. Autoridade de domínio não se resolve com trabalho dentro do site.' },
+      { q: 'O Perfil da Empresa no Google substitui as páginas de território?', a: 'Não, os dois resolvem coisas diferentes. O perfil disputa o bloco do mapa, que depende muito da proximidade de quem busca. As páginas de território disputam o resultado orgânico, que alcança quem está pesquisando de qualquer lugar. Juntos, ocupam as duas áreas da mesma tela de resultado.' },
+      { q: 'Posso medir minha posição local pesquisando no meu navegador?', a: 'Não de forma confiável. O resultado muda conforme a localização, o histórico e a conta logada. É preciso usar ferramenta que fixe a localização e acompanhe a mesma palavra-chave no mesmo lugar todos os dias.' },
+    ],
+  },
+  {
     slug: 'marketing-para-arquitetos',
     metaTitle: 'Marketing para arquitetos: como captar clientes sem depender de indicação',
     metaDescription: 'Site, Google Maps, conteúdo e rastreio: os quatro pilares do marketing para escritórios de arquitetura, com o case real da Mantana Arquitetura.',
