@@ -60,7 +60,13 @@ export function articleOg({
   authorName?: string
 }) {
   const path = `/blog/${slug}`
-  const ogImageUrl = `${BASE}/og-home.jpg`
+  // A capa do proprio post e o og:image. Esta linha era fixa em og-home.jpg e o
+  // coverUrl recebido aqui era ignorado, entao todo post compartilhado no
+  // WhatsApp e no LinkedIn aparecia com a imagem generica da home.
+  // Capa relativa ganha o dominio; capa ja absoluta e usada como veio.
+  const ogImageUrl = coverUrl
+    ? (coverUrl.startsWith('http') ? coverUrl : `${BASE}${coverUrl}`)
+    : `${BASE}/og-home.jpg`
 
   return {
     alternates: { canonical: path },
