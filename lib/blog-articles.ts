@@ -26,6 +26,75 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'marketing-para-arquitetos',
+    metaTitle: 'Marketing para arquitetos: como captar clientes sem depender de indicação',
+    metaDescription: 'Site, Google Maps, conteúdo e rastreio: os quatro pilares do marketing para escritórios de arquitetura, com o case real da Mantana Arquitetura.',
+    title: 'Marketing para arquitetos: como captar clientes sem depender só de indicação',
+    subtitle: 'Indicação é o melhor lead que existe, mas não dá para acelerar. Os quatro pilares que fazem um escritório de arquitetura ser encontrado no Google, com o case real da Mantana Arquitetura.',
+    tag: 'Estratégia & Gestão',
+    breadcrumb: 'Estratégia',
+    dateISO: '2026-11-30',
+    coverAlt: 'Marketing para arquitetos: maquete de casa em vidro com pino de localização, avaliações e busca conectados ao projeto',
+    author: 'Marcos Blaustein',
+    bodyHtml: `
+<p class="lead">A maioria dos escritórios de arquitetura cresce do mesmo jeito: um cliente satisfeito indica outro. Funciona, até o mês em que ninguém indica. Aí a agenda esvazia e não existe nenhum canal para ligar.</p>
+<p><strong>Resposta direta:</strong> marketing para arquitetos não é postar fotos bonitas no Instagram. É montar uma estrutura que faça o escritório ser encontrado por quem está procurando um arquiteto agora, e que mostre de onde cada contato veio. Essa estrutura tem quatro pilares: <strong>site</strong>, <strong>Google Maps</strong>, <strong>conteúdo</strong> e <strong>rastreio</strong>. Abaixo explicamos cada um e mostramos como aplicamos na Mantana Arquitetura, escritório de São Paulo que atende obras residenciais, comerciais e corporativas.</p>
+<h2>Por que indicação não basta</h2>
+<p>Indicação é o melhor lead que existe: chega com confiança e fecha rápido. O problema não é ela, é depender só dela.</p>
+<ul>
+<li><strong>Não dá para acelerar.</strong> O escritório não controla quando o próximo cliente vai indicar.</li>
+<li><strong>Não escala com o portfólio.</strong> Um escritório que já fez casas, lojas, clínicas e igrejas tem prova para vários públicos, mas a indicação só chega pelo círculo de quem já foi atendido.</li>
+<li><strong>O cliente indicado também pesquisa.</strong> Antes de ligar, ele procura o nome do escritório no Google. Se encontra um Instagram parado e nenhum site, a confiança que a indicação trouxe diminui.</li>
+</ul>
+<p>O caminho não é trocar indicação por anúncio. É criar um segundo canal, o de busca, que trabalha mesmo quando ninguém está indicando.</p>
+<h2>Os quatro pilares do marketing para arquitetos</h2>
+<h3>1. Site que funciona como portfólio e como vendedor</h3>
+<p>O site de um escritório de arquitetura costuma ser uma galeria de fotos. Galeria convence quem já decidiu contratar; não ajuda quem ainda está pesquisando. O site precisa organizar o portfólio por tipo de cliente (residencial, comercial, corporativo, institucional), porque o dono de uma clínica quer ver clínicas, não casas de campo. E precisa de um caminho curto até o contato: WhatsApp e formulário em todas as páginas. Se quiser entender o que entra no preço de um projeto assim, explicamos em <a href="/blog/quanto-custa-criar-um-site">quanto custa criar um site</a>.</p>
+<h3>2. Google Maps e Perfil da Empresa</h3>
+<p>Quando alguém busca "escritório de arquitetura" seguido do bairro ou da cidade, o primeiro bloco que aparece é o mapa. Ele não depende da força do site: depende de relevância, proximidade e avaliações. Para um escritório novo no Google, é o caminho mais curto até a primeira página. Fotos de obra novas, posts frequentes e resposta a todas as avaliações fazem diferença. Detalhamos o passo a passo em <a href="/blog/como-colocar-empresa-no-google-maps">como colocar sua empresa no Google Maps</a>.</p>
+<h3>3. Conteúdo que responde dúvidas reais</h3>
+<p>Poucas pessoas pesquisam "arquiteto". Muitas pesquisam o problema que têm: quanto custa reformar um apartamento, se precisam de arquiteto ou engenheiro, como regularizar um imóvel. Cada uma dessas dúvidas é uma porta de entrada. Um artigo bem escrito sobre o assunto coloca o escritório na frente de quem já tem uma obra na cabeça, e esse tipo de busca tem muito menos concorrência do que "escritório de arquitetura em São Paulo".</p>
+<h3>4. Rastreio: saber de onde vem cada contato</h3>
+<p>Sem rastreio, o escritório não sabe se o cliente que ligou veio do Google, do mapa, do Instagram ou de uma indicação. E sem essa resposta não dá para decidir onde investir. O mínimo é registrar a origem de cada contato do formulário e de cada clique no WhatsApp. Quando o contato cai no WhatsApp, vale ter um CRM que guarde essa origem junto da conversa; explicamos como em <a href="/blog/crm-integrado-ao-whatsapp">CRM integrado ao WhatsApp</a>.</p>
+<h2>O case: Mantana Arquitetura</h2>
+<p>A <a href="https://www.mantana.arq.br/" target="_blank" rel="noopener">Mantana Arquitetura</a> é um escritório de São Paulo com obras de casa, apartamento, loja, clínica, academia, igreja e galeria de arte. Bom portfólio, avaliações excelentes e quase nenhuma presença no Google além do próprio nome.</p>
+<p><strong>O que fizemos, pilar por pilar:</strong></p>
+<ul>
+<li><strong>Site:</strong> 16 obras organizadas em quatro segmentos (residencial, comercial, corporativo e institucional), cada uma com página própria, e contato por WhatsApp e formulário em todas as telas.</li>
+<li><strong>Perfil da Empresa:</strong> ajuste de categorias e link para o site com rastreio de origem. O perfil já tinha um ativo que poucos concorrentes têm: 26 avaliações, todas nota 5.</li>
+<li><strong>Conteúdo:</strong> 14 artigos escritos a partir das perguntas que os clientes da Mantana fazem nas primeiras reuniões, como <a href="https://www.mantana.arq.br/blog/como-regularizar-um-imovel-ja-construido" target="_blank" rel="noopener">como regularizar um imóvel já construído</a>, quanto custa o metro quadrado de construção e quando contratar arquiteto ou engenheiro.</li>
+<li><strong>Rastreio:</strong> cada contato do formulário chega com a origem gravada (Google, mapa, Instagram, campanha), e o clique no WhatsApp é medido como conversão.</li>
+</ul>
+<p><strong>O que aconteceu nas primeiras semanas:</strong></p>
+<div class="table-wrap"><table>
+<thead><tr><th>Indicador</th><th>Resultado</th></tr></thead>
+<tbody>
+<tr><td>Páginas no índice do Google</td><td>De 10 para 30 em três semanas</td></tr>
+<tr><td>Artigo sobre regularização de imóvel</td><td>Posição 25 no Google em menos de um mês</td></tr>
+<tr><td>Auditoria técnica do site</td><td>Nota 100, sem erro</td></tr>
+</tbody>
+</table></div>
+<p>São resultados de começo, e é assim que têm que ser lidos. O site ainda não está na primeira página das buscas mais disputadas, e a próxima seção explica por quê. Mas a base está pronta: o Google já encontra e entende o conteúdo, e cada contato novo vai chegar com origem registrada. A partir daqui, a próxima etapa é construir autoridade, com cadastros em portais de arquitetura e diretórios locais, e manter o ritmo de conteúdo.</p>
+<h2>Quanto tempo leva, e os erros que atrasam</h2>
+<p>Site novo não aparece no topo do Google na semana do lançamento. O Google primeiro descobre as páginas, depois decide quais vale a pena guardar no índice, e só então começa a testar em que posição elas merecem ficar. O que acelera essa decisão é autoridade: outros sites confiáveis apontando para o seu. Um escritório novo sem nenhum link entra no fim da fila, por melhor que seja o conteúdo.</p>
+<p>Na prática, o mapa responde em semanas, as buscas de dúvida específica em dois a quatro meses, e as buscas mais disputadas, como "escritório de arquitetura em São Paulo", pedem de seis meses a um ano de trabalho consistente.</p>
+<p><strong>Os erros que mais vemos em escritórios de arquitetura:</strong></p>
+<ul>
+<li><strong>Site só de fotos, sem texto.</strong> O Google não enxerga a beleza de uma foto. Sem descrição da obra, local e tipo de projeto, a página não aparece para ninguém.</li>
+<li><strong>Nome, endereço e telefone diferentes em cada lugar.</strong> Instagram com um telefone, site com outro, mapa com um endereço antigo. Isso confunde o Google e enfraquece o mapa.</li>
+<li><strong>Comprar pacote de links.</strong> Parece atalho, mas link de site de spam pode derrubar o escritório em vez de subir. Vinte links limpos valem mais que quatrocentos sujos.</li>
+<li><strong>Desistir no segundo mês.</strong> É justamente quando o Google começa a testar as páginas. Quem para ali joga fora o trabalho de base.</li>
+</ul>
+<div class="callout"><p>Seu escritório depende só de indicação? O <a href="/diagnostico">diagnóstico gratuito da OxBrand</a> mostra como ele aparece hoje no Google, no mapa e nas redes, onde estão os gargalos e por onde começar, com dados do seu próprio negócio.</p></div>
+`,
+    faq: [
+      { q: 'Arquiteto pode fazer anúncio?', a: 'Pode. O Código de Ética do CAU proíbe promessa de resultado, comparação depreciativa com colegas e oferta de preço vil, mas permite divulgar serviços, portfólio e conteúdo educativo. Anúncio sóbrio, que mostra obra e explica processo, está dentro da regra.' },
+      { q: 'Instagram não basta para um escritório de arquitetura?', a: 'O Instagram mostra o trabalho para quem já segue o escritório. O Google traz quem ainda não conhece e está procurando agora. Os dois se completam: o Instagram nutre, a busca capta.' },
+      { q: 'Quanto investir em marketing para arquitetos?', a: 'Depende do tamanho da operação e da meta de projetos por mês. Para a maioria dos escritórios, a ordem certa é primeiro a base (site, mapa e rastreio), depois conteúdo e, só então, anúncio pago para acelerar o que já está funcionando.' },
+      { q: 'Em quanto tempo o escritório aparece no Google?', a: 'O mapa costuma responder em semanas. Artigos sobre dúvidas específicas, em dois a quatro meses. As buscas mais disputadas, de seis meses a um ano.' },
+    ],
+  },
+  {
     slug: 'quanto-custa-uma-agencia-de-marketing-digital',
     metaTitle: 'Quanto custa uma agência de marketing digital em 2026?',
     metaDescription: 'Quanto custa contratar uma agência de marketing digital: modelos de cobrança, o que entra no fee, quanto separar para mídia e como saber se o investimento se paga.',
