@@ -103,7 +103,7 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'marketing-para-arquitetos',
-    metaTitle: 'Marketing para arquitetos: como captar clientes sem depender de indicação',
+    metaTitle: 'Marketing para arquitetos: clientes sem depender de indicação',
     metaDescription: 'Site, Google Maps, conteúdo e rastreio: os quatro pilares do marketing para escritórios de arquitetura, com o case real da Mantana Arquitetura.',
     title: 'Marketing para arquitetos: como captar clientes sem depender só de indicação',
     subtitle: 'Indicação é o melhor lead que existe, mas não dá para acelerar. Os quatro pilares que fazem um escritório de arquitetura ser encontrado no Google, com o case real da Mantana Arquitetura.',
@@ -173,7 +173,7 @@ export const ARTICLES: Article[] = [
   {
     slug: 'quanto-custa-uma-agencia-de-marketing-digital',
     metaTitle: 'Quanto custa uma agência de marketing digital em 2026?',
-    metaDescription: 'Quanto custa contratar uma agência de marketing digital: modelos de cobrança, o que entra no fee, quanto separar para mídia e como saber se o investimento se paga.',
+    metaDescription: 'Quanto custa uma agência de marketing digital: modelos de cobrança, o que entra no fee, quanto separar para mídia e como saber se o valor se paga.',
     title: 'Quanto custa uma agência de marketing digital (e como saber se vale o preço)',
     subtitle: 'O valor da mensalidade é só uma parte da conta. O que decide se o investimento se paga é o que está incluído, quanto vai para mídia e como o resultado é medido. É isso que este guia organiza.',
     tag: 'Gestão & Estratégia',
@@ -294,7 +294,7 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'leads-para-construtoras',
-    metaTitle: 'Leads para construtoras: como gerar contatos que viram venda',
+    metaTitle: 'Leads para construtoras: canais, custo por lead e qualificação',
     metaDescription: 'Como gerar leads para construtoras e incorporadoras: canais que funcionam, quanto custa um lead, como qualificar no WhatsApp e medir venda, não só cadastro.',
     title: 'Leads para construtoras: como gerar contatos que viram venda',
     subtitle: 'Construtora não precisa de mais cadastros. Precisa de contatos com renda, momento e interesse compatíveis com o empreendimento. Este guia mostra como gerar, qualificar e medir esse tipo de lead.',
@@ -1781,8 +1781,8 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'kommo-planos-e-precos',
-    metaTitle: 'Kommo planos e preços 2026: valores, limites e qual escolher',
-    metaDescription: 'Kommo em novembro de 2026: Básico US$ 20, Avançado US$ 30 e Pro US$ 45 por usuário/mês, cobrança em dólar ou real, limites de leads e IA e qual plano escolher.',
+    metaTitle: 'Kommo planos e preços 2026: US$ 20, US$ 30 ou US$ 45?',
+    metaDescription: 'Valores atuais da Kommo: Básico US$ 20, Avançado US$ 30 e Pro US$ 45 por usuário/mês, cobrança em dólar ou real, limites de leads, IA e qual escolher.',
     title: 'Kommo: planos e preços (e qual escolher para a sua empresa)',
     subtitle: 'Quanto custa, quais são os planos e qual faz sentido para o seu tamanho de operação. O comparativo direto de quem é Top 5% parceiro Kommo no Brasil, sem empurrar o plano mais caro.',
     tag: 'CRM & Vendas',
