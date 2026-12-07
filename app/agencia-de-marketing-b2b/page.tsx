@@ -2,10 +2,10 @@ import type { Metadata } from 'next'
 import { pageOg } from '@/lib/og'
 import { SolutionPageTemplate } from '@/components/solution-page-template'
 
-const DESC = 'Agência de marketing B2B para empresas com ticket alto e ciclo longo: geração de demanda, inbound, tráfego pago, CRM e integração com o comercial, medidos em pipeline.'
+const DESC = 'Agência de marketing B2B para ticket alto e ciclo longo: geração de demanda, inbound, tráfego pago e CRM ligados ao comercial, medidos em pipeline.'
 
 export const metadata: Metadata = {
-  title: 'Agência de Marketing B2B: demanda e pipeline previsíveis | OxBrand',
+  title: 'Agência de Marketing B2B: pipeline previsível | OxBrand',
   description: DESC,
   ...pageOg({ title: 'Agência de Marketing B2B', description: DESC, path: '/agencia-de-marketing-b2b', subtitle: 'Marketing B2B' }),
 }
