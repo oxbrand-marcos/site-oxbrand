@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { SolutionPageTemplate } from '@/components/solution-page-template'
 import { pageOg } from '@/lib/og'
 
-const DESC = 'Agência de SEO e GEO em Mogi das Cruzes com atuação nacional: SEO técnico, conteúdo, SEO local no Google Maps e presença nas respostas de IA, medidos em contato e venda.'
+const DESC = 'Agência de SEO e GEO em Mogi das Cruzes, com atuação nacional: SEO técnico, SEO local no Google Maps e presença nas respostas de IA, medidos em venda.'
 
 export const metadata: Metadata = {
   title: 'Agência de SEO e GEO em Mogi das Cruzes | OxBrand',
