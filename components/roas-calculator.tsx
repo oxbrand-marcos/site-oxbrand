@@ -51,13 +51,13 @@ export function RoasCalculator() {
         <p className="text-sm text-zinc-600">Preencha com os números do mês. A conta é feita aqui no navegador, nada é enviado.</p>
       </div>
 
-      <div className="grid sm:grid-cols-3 gap-4">
+      <div className="grid sm:grid-cols-3 gap-4 items-end">
         <label className="flex flex-col gap-1.5 text-sm text-zinc-700">
           Investimento em anúncios (R$)
           <input inputMode="decimal" className={field} value={invest} onChange={(e) => setInvest(e.target.value)} />
         </label>
         <label className="flex flex-col gap-1.5 text-sm text-zinc-700">
-          Receita atribuída aos anúncios (R$)
+          Receita dos anúncios (R$)
           <input inputMode="decimal" className={field} value={receita} onChange={(e) => setReceita(e.target.value)} />
         </label>
         <label className="flex flex-col gap-1.5 text-sm text-zinc-700">
