@@ -10,6 +10,7 @@ import { ArticleRelated } from '@/components/article-related'
 import { ArticleSidebar } from '@/components/article-sidebar'
 import { blogPostingSchema, breadcrumbSchema, faqPageSchema, jsonLd } from '@/lib/jsonld'
 import { readingTime } from '@/lib/utils'
+import { RoasCalculator } from '@/components/roas-calculator'
 import { type Article, ARTICLES, articleText, coverFor } from '@/lib/blog-articles'
 
 function formatDate(iso: string) {
@@ -93,6 +94,8 @@ export function ArticleRenderer({ article }: { article: Article }) {
               {/* Corpo do artigo */}
               <div className="max-w-3xl flex flex-col gap-8">
                 <ArticleAuthor author={getAuthor(article.author)} />
+
+                {article.slug === 'como-calcular-roas' && <RoasCalculator />}
 
                 <div className="article-body" dangerouslySetInnerHTML={{ __html: bodyWithIds }} />
 
