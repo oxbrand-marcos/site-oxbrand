@@ -97,6 +97,22 @@ const faqs = [
     q: 'Qual a diferença entre a OxBrand e outras agências de marketing em Mogi?',
     a: 'Método e integração. Enquanto vendem execução, entregamos direção: estratégia, tráfego, CRM e comercial funcionando como um sistema único, com reuniões objetivas e indicadores claros.',
   },
+  {
+    q: 'Vocês atendem Suzano, Arujá, Itaquaquecetuba e Guararema?',
+    a: 'Sim. Atendemos todo o Alto Tietê com a mesma equipe da sede em Mogi: Suzano, Arujá, Itaquaquecetuba, Guararema, Poá, Ferraz de Vasconcelos, Biritiba Mirim, Salesópolis e Santa Isabel. As campanhas são segmentadas por cidade e por raio, para o investimento chegar a quem realmente pode comprar de você.',
+  },
+  {
+    q: 'Vocês colocam minha empresa no Google Maps de Mogi das Cruzes?',
+    a: 'Sim. Otimizamos o Perfil da Empresa no Google (categorias, serviços, fotos, posts e rotina de avaliações) e alinhamos o site com o endereço e a região atendida. É o mesmo trabalho que mantém a ficha da própria OxBrand com nota 5,0 no Google.',
+  },
+  {
+    q: 'Quanto investir em anúncios para uma empresa de Mogi das Cruzes?',
+    a: 'Depende do ticket médio, da margem e de quantos clientes novos o seu comercial consegue atender por mês. A verba de mídia é separada do valor da gestão e vai direto para o Google e a Meta. Abaixo de um certo volume a campanha não gera dado suficiente para decidir nada, então dizemos no diagnóstico se o seu momento comporta anúncio ou se o dinheiro rende mais em Google Maps e SEO local.',
+  },
+  {
+    q: 'Agência de Mogi ou agência de São Paulo: qual faz mais sentido?',
+    a: 'O que decide é o método, não o CEP. A vantagem de uma agência da região é conhecer o mercado local, os concorrentes e os bairros, e estar a uma reunião presencial de distância. A OxBrand junta as duas coisas: sede em Mogi e padrão de entrega de mercado nacional, com clientes em 6 países.',
+  },
 ]
 
 // Schema JSON-LD, LocalBusiness + FAQPage
@@ -130,6 +146,9 @@ const localBusinessSchema = {
     'Ferraz de Vasconcelos',
     'Arujá',
     'Guararema',
+    'Biritiba Mirim',
+    'Salesópolis',
+    'Santa Isabel',
     'Alto Tietê',
   ],
   sameAs: ['https://www.instagram.com/oxbrand.br'],
@@ -458,6 +477,43 @@ export default function LpMogiPage() {
               </div>
 
             </div>
+          </div>
+        </section>
+
+        {/* ── MARKETING LOCAL: CONTEÚDO ─────────────────────────────── */}
+        <section className="py-20 grid-bg border-b border-border" aria-label="Marketing digital em Mogi das Cruzes">
+          <div className="max-w-3xl mx-auto px-6 flex flex-col gap-6 text-muted-foreground leading-relaxed">
+            <span className="mono-tag text-primary/70">Mercado local</span>
+            <h2 className="text-3xl sm:text-4xl font-bold text-foreground text-balance">
+              Como funciona o marketing digital em Mogi das Cruzes
+            </h2>
+            <p>
+              Mogi das Cruzes tem um comportamento de compra próprio. O cliente daqui pesquisa no Google, abre o Maps para ver quem está perto, lê as avaliações e chama no WhatsApp. Muitas vezes isso acontece em menos de dez minutos, e quem não aparece nesse caminho simplesmente não entra na disputa. Por isso uma agência de marketing digital em Mogi das Cruzes precisa trabalhar três frentes ao mesmo tempo: ser encontrada, ser escolhida e responder rápido.
+            </p>
+            <p>
+              Ser encontrada é posição no Google, presença no Maps e anúncio para quem já está procurando o seu serviço na cidade. Ser escolhida é prova: avaliações reais, site que explica o que você faz e casos de clientes. Responder rápido é processo comercial: o lead que chega às 19h de uma terça precisa de resposta, e é aí que o CRM ligado ao WhatsApp separa quem vende de quem só gera contato.
+            </p>
+
+            <h3 className="text-xl font-bold text-foreground mt-4">O que mais funciona para empresas da região</h3>
+            <ul className="flex flex-col gap-3 list-disc pl-5">
+              <li><strong className="text-foreground">Google Maps e SEO local:</strong> boa parte das buscas com intenção de compra em Mogi termina no mapa. Perfil completo, categoria certa, fotos atualizadas e uma rotina de avaliações pesam mais do que qualquer post bonito. Explicamos o passo a passo no artigo sobre <a href="/blog/seo-local" className="text-primary hover:underline">SEO local</a>.</li>
+              <li><strong className="text-foreground">Tráfego pago segmentado por raio:</strong> anunciar para o estado inteiro queima verba. Em Mogi e no Alto Tietê a segmentação por cidade, bairro e raio coloca o anúncio na frente de quem pode visitar ou contratar você. Veja como fazemos em <a href="/trafego-pago-mogi-das-cruzes" className="text-primary hover:underline">tráfego pago em Mogi das Cruzes</a>.</li>
+              <li><strong className="text-foreground">CRM e WhatsApp organizados:</strong> o mercado local vende por conversa. Sem funil, o lead esfria no celular do vendedor. Implantamos o <a href="/solucoes/crm-kommo" className="text-primary hover:underline">CRM Kommo</a> como Top 5% dos parceiros no Brasil.</li>
+              <li><strong className="text-foreground">Site rápido e com rastreio:</strong> é onde o anúncio e a busca orgânica desembocam. Site lento ou sem rastreio é dinheiro de mídia sem retorno medido.</li>
+            </ul>
+
+            <h3 className="text-xl font-bold text-foreground mt-4">Segmentos que mais atendemos em Mogi e no Alto Tietê</h3>
+            <p>
+              Construção civil, incorporação e imobiliário, com geração de leads para lançamentos e obras (veja <a href="/blog/leads-para-construtoras" className="text-primary hover:underline">leads para construtoras</a>). Advocacia e serviços jurídicos, como no trabalho com a <a href="/nossos-clientes/comissao-direito-empresarial-oab-mogi" className="text-primary hover:underline">Comissão de Direito Empresarial da OAB Mogi</a> e com a <a href="/nossos-clientes/bmr-advogados" className="text-primary hover:underline">BMR Advogados</a>. Clínicas e saúde, indústria e empresas B2B, transportes e serviços de alto ticket, como a <a href="/nossos-clientes/truck-center-express" className="text-primary hover:underline">Truck Center Express</a>, que ampliou a carteira de clientes em mais de 30%.
+            </p>
+
+            <h3 className="text-xl font-bold text-foreground mt-4">Cidades atendidas a partir da sede em Mogi</h3>
+            <p>
+              A equipe que atende Mogi das Cruzes é a mesma que atende o resto do Alto Tietê. Em <strong className="text-foreground">Suzano</strong> e <strong className="text-foreground">Itaquaquecetuba</strong>, onde há muita indústria e comércio, o foco costuma ser geração de demanda B2B e tráfego local. Em <strong className="text-foreground">Arujá</strong> e <strong className="text-foreground">Santa Isabel</strong>, serviços e empresas de médio porte que querem sair da dependência de indicação. Em <strong className="text-foreground">Guararema</strong>, <strong className="text-foreground">Biritiba Mirim</strong> e <strong className="text-foreground">Salesópolis</strong>, turismo, gastronomia e comércio que dependem de aparecer no Maps. Em <strong className="text-foreground">Poá</strong> e <strong className="text-foreground">Ferraz de Vasconcelos</strong>, varejo e serviços de bairro que vivem de busca local.
+            </p>
+            <p>
+              Para todas, o ponto de partida é o mesmo: um <a href="/diagnostico" className="text-primary hover:underline">diagnóstico gratuito</a> que mostra onde a demanda está escapando e quanto faz sentido investir. Se você quer entender valores antes de conversar, publicamos <a href="/blog/quanto-custa-uma-agencia-de-marketing-digital" className="text-primary hover:underline">quanto custa uma agência de marketing digital</a> com as faixas reais de mercado.
+            </p>
           </div>
         </section>
 

@@ -253,7 +253,6 @@ export const ARTICLES: Article[] = [
       { q: 'Qual o plano do Kommo mais indicado para começar?', a: 'Para a maioria das pequenas empresas, o Básico resolve o essencial (funil, WhatsApp, Instagram e histórico). Quem já precisa de Salesbot, automações e disparos deve começar no Avançado.' },
       { q: 'O Kommo substitui o WhatsApp Business?', a: 'Ele usa o seu número de WhatsApp, mas organiza as conversas num funil de vendas, com responsável, etapa, tarefas e histórico. A conversa continua no WhatsApp para o cliente; para o time, tudo fica registrado no CRM.' },
       { q: 'Quanto tempo leva para implantar o Kommo?', a: 'Uma implantação bem feita, com funil desenhado, canais conectados, automações e treinamento, leva cerca de 15 dias. Sozinha, a empresa costuma levar meses para chegar ao mesmo ponto.' },
-      { q: 'Kommo ou RD Station CRM?', a: 'O Kommo é mais forte para quem vende por conversa no WhatsApp. O RD Station faz mais sentido para quem nutre leads por email e automação de marketing. Fizemos o comparativo completo no artigo Kommo vs RD Station.' },
     ],
     bodyHtml: `
 <p class="lead">Somos Top 5% dos parceiros Kommo no Brasil, e mesmo assim a primeira coisa que perguntamos numa reunião não é qual plano a empresa quer. É quantos contatos chegam por mês e o que acontece com eles. Porque o Kommo vale muito a pena para algumas empresas e é custo parado para outras.</p>
@@ -620,13 +619,14 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'como-calcular-roas',
-    metaTitle: 'Como calcular ROAS (com ROI e ROAS de equilíbrio) | OxBrand',
-    metaDescription: 'Fórmula do ROAS, diferença entre ROAS e ROI, como achar o ROAS mínimo pela margem e por que o ROAS da plataforma engana. Exemplos com números.',
+    metaTitle: 'Como calcular ROAS: fórmula e calculadora grátis | OxBrand',
+    metaDescription: 'Calculadora de ROAS grátis: coloque investimento, receita e margem e veja ROAS, ROI e o ROAS de equilíbrio. Fórmula, exemplos e por que a plataforma engana.',
     title: 'Como calcular ROAS: a conta que mostra se o anúncio dá lucro',
     subtitle: 'ROAS é a métrica mais citada em tráfego pago e uma das mais mal interpretadas. A fórmula é simples. O que define se o número é bom ou ruim é a sua margem.',
     tag: 'Tráfego & Aquisição',
     breadcrumb: 'Tráfego Pago',
     dateISO: '2026-11-16',
+    updatedISO: '2026-12-14',
     coverAlt: 'Como calcular ROAS: retorno sobre investimento em anúncios em um painel de métricas',
     author: 'Marcos Blaustein',
     bodyHtml: `
@@ -1781,20 +1781,21 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'kommo-planos-e-precos',
-    metaTitle: 'Kommo planos e preços 2026: US$ 20, US$ 30 ou US$ 45?',
-    metaDescription: 'Valores atuais da Kommo: Básico US$ 20, Avançado US$ 30 e Pro US$ 45 por usuário/mês, cobrança em dólar ou real, limites de leads, IA e qual escolher.',
+    metaTitle: 'Kommo planos e preços 2026: valores em dólar e em real',
+    metaDescription: 'Kommo em real: Básico cerca de R$ 115, Avançado R$ 172 e Pro R$ 258 por usuário/mês (US$ 20, 30 e 45). Ciclo de 6 meses, limites de leads e qual escolher.',
     title: 'Kommo: planos e preços (e qual escolher para a sua empresa)',
     subtitle: 'Quanto custa, quais são os planos e qual faz sentido para o seu tamanho de operação. O comparativo direto de quem é Top 5% parceiro Kommo no Brasil, sem empurrar o plano mais caro.',
     tag: 'CRM & Vendas',
     breadcrumb: 'CRM',
     dateISO: '2026-07-24',
-    updatedISO: '2026-11-27',
+    updatedISO: '2026-12-14',
     coverAlt: 'Comparativo de planos e preços do Kommo CRM',
     author: 'Marcos Blaustein',
     faq: [
       { q: 'Quanto custa o Kommo?', a: 'Na tabela em português de novembro de 2026, o Kommo custa US$ 20 por usuário/mês no Básico, US$ 30 no Avançado e US$ 45 no Pro. O Empresarial é sob medida. Não existe pagamento mensal: a assinatura mínima é de 6 meses. Em real, depende da cotação do dólar.' },
       { q: 'Qual o melhor plano do Kommo?', a: 'Para a maioria das empresas que já vendem por WhatsApp, o plano Avançado é o ponto de equilíbrio entre automação e custo. Times pequenos começam bem no Básico; operações maduras vão para o Pro, e o Empresarial é sob medida.' },
       { q: 'O Kommo tem plano gratuito?', a: 'O Kommo trabalha com teste gratuito por tempo limitado, não com um plano gratuito permanente. Dá para testar antes de decidir, e é o que recomendamos, para o time sentir a ferramenta antes de contratar.' },
+      { q: 'Quanto custa o Kommo em reais?', a: 'Com o dólar a R$ 5,74 (fechamento de 11 de dezembro de 2026), o Kommo sai por cerca de R$ 114,80 por usuário/mês no Básico, R$ 172,20 no Avançado e R$ 258,30 no Pro. No ciclo mínimo de 6 meses, isso dá R$ 688,80, R$ 1.033,20 e R$ 1.549,80 por usuário. O valor exato em real é fechado na contratação.' },
       { q: 'O Kommo cobra em reais?', a: 'O Kommo cobra em dólar (USD) ou em real (BRL), à escolha na contratação, e permite parcelar a assinatura em pagamentos mensais. A tabela pública mostra o preço em dólar; o valor em real acompanha o câmbio e é confirmado no momento da compra.' },
       { q: 'Quanto custa o Kommo por mês?', a: 'O preço é por usuário/mês, mas a cobrança é por período: no ciclo mínimo de 6 meses, cada usuário custa US$ 120 no Básico, US$ 180 no Avançado e US$ 270 no Pro. Um time de 3 pessoas no Avançado paga US$ 540 pelos 6 meses.' },
       { q: 'Quem já é cliente paga o preço novo?', a: 'Não. O reajuste de 1º de setembro de 2026 vale só para novos clientes nos planos Básico e Avançado. Quem já assinava mantém o preço anterior enquanto continuar no mesmo plano.' },
@@ -1813,7 +1814,19 @@ export const ARTICLES: Article[] = [
 <tr><td>Empresarial</td><td>Sob medida</td><td>Grandes operações, com necessidade de segurança e suporte dedicado</td></tr>
 </tbody>
 </table></div>
-<p><strong>Exemplo de conta:</strong> um time de 3 vendedores no Avançado paga 3 × US$ 30 = US$ 90 por mês, o que dá US$ 540 no ciclo mínimo de 6 meses e US$ 1.080 em 12 meses. Em real, multiplique pela cotação do dólar no dia da contratação.</p>
+<p><strong>Exemplo de conta:</strong> um time de 3 vendedores no Avançado paga 3 × US$ 30 = US$ 90 por mês, o que dá US$ 540 no ciclo mínimo de 6 meses e US$ 1.080 em 12 meses. Em real, com o dólar a R$ 5,74, são cerca de R$ 3.099,60 no ciclo de 6 meses.</p>
+<h2>Kommo preços em reais (dezembro de 2026)</h2>
+<p>A tabela oficial é em dólar, mas quem vai aprovar o orçamento pensa em real. A conversão abaixo usa o dólar comercial a <strong>R$ 5,74</strong>, fechamento de 11 de dezembro de 2026. É uma referência para planejar: o valor final em real é fechado pelo Kommo no dia da contratação.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Plano</th><th>Por usuário/mês</th><th>Por usuário no ciclo de 6 meses</th><th>Time de 3 no ciclo de 6 meses</th></tr></thead>
+<tbody>
+<tr><td>Básico (US$ 20)</td><td>R$ 114,80</td><td>R$ 688,80</td><td>R$ 2.066,40</td></tr>
+<tr><td>Avançado (US$ 30)</td><td>R$ 172,20</td><td>R$ 1.033,20</td><td>R$ 3.099,60</td></tr>
+<tr><td>Pro (US$ 45)</td><td>R$ 258,30</td><td>R$ 1.549,80</td><td>R$ 4.649,40</td></tr>
+<tr><td>Empresarial</td><td colspan="3">Sob medida, negociado direto com o Kommo</td></tr>
+</tbody>
+</table></div>
+<p>Se o dólar subir 5% até a contratação, some 5% a esses valores. Por isso, no orçamento interno, trabalhe com uma margem de câmbio.</p>
 <h2>Limites de cada plano do Kommo</h2>
 <p>O preço é só metade da decisão. A outra metade são os limites, e é aqui que muita empresa descobre, depois de contratar, que o plano mais barato não comporta a operação.</p>
 <div class="table-wrap"><table>
@@ -1830,7 +1843,7 @@ export const ARTICLES: Article[] = [
 <p>Os créditos de IA são multiplicados pelo número de licenças, renovam todo mês e não acumulam. Todos os usuários da conta precisam estar no mesmo plano: não dá para colocar o gestor no Pro e o resto do time no Básico.</p>
 <h2>Kommo em dólar ou em real?</h2>
 <p>O Kommo cobra em dólar ou em real e permite parcelar a assinatura em pagamentos mensais. A tabela pública mostra o valor em dólar; em real, o preço acompanha o câmbio e é fechado no momento da contratação. Para orçamento interno, a conta segura é: usuários × preço do plano × meses do ciclo × cotação do dia, com margem para a variação do dólar.</p>
-<p>Valores conferidos em novembro de 2026 na tabela em português do site oficial do Kommo. Atenção a uma diferença que confunde: a tabela internacional, em inglês, cobra mais (US$ 25 no Básico e US$ 35 no Avançado). O Kommo reajusta preços periodicamente, então confirme o valor vigente antes de fechar. Abaixo, a lógica de qual plano serve para quem, que é o que mais pesa no resultado.</p>
+<p>Valores em dólar conferidos na tabela em português do site oficial do Kommo; a conversão para real foi atualizada em 14 de dezembro de 2026. Atenção a uma diferença que confunde: a tabela internacional, em inglês, cobra mais (US$ 25 no Básico e US$ 35 no Avançado). O Kommo reajusta preços periodicamente, então confirme o valor vigente antes de fechar. Abaixo, a lógica de qual plano serve para quem, que é o que mais pesa no resultado.</p>
 <h2>Como o Kommo cobra (o modelo, antes do preço)</h2>
 <ul>
 <li><strong>Por usuário, por mês:</strong> o valor é multiplicado pelo número de pessoas do time que vão usar o sistema.</li>
@@ -1853,11 +1866,11 @@ export const ARTICLES: Article[] = [
 <p>O erro mais comum não é escolher o plano errado, é escolher o plano certo e configurar mal. Um Kommo Avançado sem funil bem desenhado rende menos que um Básico bem implementado. Preço é o menor dos fatores; implementação é o que define o resultado.</p>
 <h2>Kommo vale a pena?</h2>
 <p>Vale, para um perfil claro: empresas que recebem leads pelo WhatsApp, têm mais de um vendedor e hoje não conseguem dizer quantos contatos entraram e converteram no mês. Para esse perfil, o custo do Kommo é uma fração do que se perde em lead mal atendido.</p>
-<p>Não vale (ainda) se você recebe pouquíssimos contatos e uma pessoa dá conta com folga. Nesse caso, o problema não é CRM, é gerar demanda primeiro. A gente diz isso antes de vender, porque ferramenta parada é custo, não solução.</p>
+<p>Não vale (ainda) se você recebe pouquíssimos contatos e uma pessoa dá conta com folga. Nesse caso, o problema não é CRM, é gerar demanda primeiro. A gente diz isso antes de vender, porque ferramenta parada é custo, não solução. A análise completa está em <a href="/blog/kommo-vale-a-pena">Kommo vale a pena?</a>, e se a dúvida é entre ferramentas, veja o comparativo <a href="/blog/kommo-vs-rd-station">Kommo vs RD Station</a>.</p>
 <h2>Preço não é o que decide o resultado</h2>
 <p>Depois de implementar Kommo em dezenas de operações, a conclusão é sempre a mesma: o que separa quem cresce de quem desiste não é o plano contratado, é a configuração. Funil desenhado para o seu processo, automações que fazem sentido e um time treinado valem mais que qualquer recurso extra do plano premium.</p>
 <p>É por isso que, mais do que contratar o Kommo, o que muda o jogo é implementá-lo bem. Se você quer entender qual plano e qual configuração servem para a sua operação, essa é a conversa do nosso serviço de <a href="/solucoes/crm-kommo">CRM Kommo</a>. E se ainda está entendendo como o CRM se conecta ao WhatsApp, comece por <a href="/blog/crm-integrado-ao-whatsapp">este guia</a>.</p>
-<div class="callout"><p>Conteúdo atualizado em 27 de novembro de 2026. Os planos e preços do Kommo mudam periodicamente; confira sempre os valores vigentes no site oficial do Kommo antes de decidir.</p></div>
+<div class="callout"><p>Conteúdo atualizado em 14 de dezembro de 2026. Os planos e preços do Kommo mudam periodicamente; confira sempre os valores vigentes no site oficial do Kommo antes de decidir.</p></div>
 <p>A OxBrand implementa o Kommo com método: o plano certo para o seu tamanho e a configuração que faz o time realmente usar. Somos uma <a href="/agencia-de-marketing-digital-mogi-das-cruzes">agência de marketing digital em Mogi das Cruzes</a>, Top 5% dos parceiros Kommo no Brasil, com atuação nacional. Agende um <a href="/diagnostico">diagnóstico gratuito</a>.</p>
 `,
   },
