@@ -2789,6 +2789,63 @@ export const ARTICLES: Article[] = [
       { q: 'Como conciliar inbound com representantes comerciais?', a: 'Com CRM e regra de distribuição clara por região, linha ou porte. O inbound gera o contato, o CRM direciona para o representante certo e registra o andamento até o pedido, para que nenhum lead se perca.' },
     ],
   },
+  {
+    slug: 'treinamento-de-alta-performance-para-equipes',
+    metaTitle: 'Treinamento de alta performance para equipes | OxBrand',
+    metaDescription: 'Por que a OxBrand levou a RYKI para dentro do time: o método RYKI Experience In Company, os quatro pilares e o que o módulo de resiliência mudou.',
+    title: 'Treinamento de alta performance para equipes: por que levamos a RYKI para dentro da OxBrand',
+    subtitle: 'Desde outubro, o time da OxBrand passa pelo RYKI Experience In Company, programa de desenvolvimento humano da RYKI Mentoria para Alta Performance. O que é o método, como ele funciona dentro de uma agência e o que o primeiro módulo, de resiliência, já deixou no time.',
+    tag: 'Estratégia & Gestão',
+    breadcrumb: 'Gestão',
+    dateISO: '2026-12-15',
+    coverAlt: 'Treinamento de alta performance para equipes: time conectado em círculo ao redor de um bambu luminoso, símbolo de resiliência',
+    author: 'Marcos Blaustein',
+    bodyHtml: `
+<p class="lead">Agência de marketing vive de gente. Ferramenta, mídia e método ajudam, mas quem decide se o cliente vai receber um trabalho bem pensado ou um trabalho só entregue é a pessoa que está do outro lado da tela, numa terça-feira qualquer, com prazo apertado.</p>
+<p><strong>Resposta direta:</strong> treinamento de alta performance para equipes é um processo contínuo de desenvolvimento humano que trabalha clareza de direção, constância e execução no dia a dia do time, e não uma palestra motivacional isolada. Na OxBrand, escolhemos fazer isso com a <a href="https://www.rykialtaperformance.com.br/">RYKI, mentoria para alta performance</a>, de Mogi das Cruzes, no formato In Company, que acompanha a empresa ao longo de meses.</p>
+<h2>Por que uma agência de marketing investe em desenvolvimento humano</h2>
+<p>Nós falamos muito de processo aqui no blog: funil, CRM, rastreamento, rotina de otimização. Tudo isso continua valendo. Mas, depois de alguns anos operando, ficou claro para mim e para a Walquiria que processo sem gente preparada vira papel. O checklist existe, e ninguém olha. A reunião acontece, e ninguém sai com uma decisão.</p>
+<p>O gargalo de uma operação de serviço raramente é técnico. Ele aparece em coisas como:</p>
+<ul>
+<li><strong>Responsabilidade.</strong> A diferença entre fazer a tarefa e se sentir dono do resultado do cliente.</li>
+<li><strong>Reação à pressão.</strong> Prazo apertado, cliente insatisfeito, campanha que não performou. Cada pessoa reage de um jeito, e essa reação define a qualidade do que sai.</li>
+<li><strong>Constância.</strong> Fazer bem uma vez é fácil. Fazer bem toda semana, para todos os clientes, é outra coisa.</li>
+<li><strong>Comunicação entre áreas.</strong> Atendimento, design, tráfego e conteúdo precisam conversar sem ruído para o cliente receber uma operação só.</li>
+</ul>
+<p>Nenhum desses pontos se resolve com mais uma ferramenta. Eles se resolvem com gente que entende o próprio papel e escolhe, todos os dias, fazer bem feito. Foi isso que fomos buscar.</p>
+<h2>Quem é a RYKI</h2>
+<p>A RYKI é uma empresa de desenvolvimento humano e performance de Mogi das Cruzes, fundada pelos mentores <strong>Yoshio Kimura</strong> e <strong>Emilly Kageyama</strong>. O Yoshio traz décadas de experiência como atleta e técnico de judô de alto rendimento e como empresário; a Emilly, advogada, se dedica a transformar conceitos de neurociência em ferramentas práticas para o dia a dia.</p>
+<p>A empresa atende pessoas, líderes, equipes e empresas com palestras, treinamentos e programas de longa duração, e se posiciona de um jeito que nos chamou a atenção logo na primeira conversa: a proposta não é vender motivação passageira, e sim um sistema que sustenta a mudança ao longo do tempo. Quem quiser conhecer a linha de pensamento deles tem um bom ponto de partida no texto <a href="https://www.rykialtaperformance.com.br/conhecimento/nao-falta-motivacao-falta-direcao">"Não falta motivação, falta direção"</a>, publicado no site da RYKI.</p>
+<h2>O método: RYKI Experience In Company</h2>
+<p>O programa que contratamos é o <a href="https://www.rykialtaperformance.com.br/#experience">RYKI Experience In Company</a>, voltado ao desenvolvimento pessoal e organizacional dentro das empresas, com foco em liderança, equipe e cultura. A lógica do método segue uma ordem que faz muito sentido para quem trabalha com marketing: primeiro <strong>clareza de direção</strong>, depois <strong>estrutura para sustentar a constância</strong>, e só então <strong>execução</strong>.</p>
+<p>O conteúdo é organizado em quatro pilares:</p>
+<ol>
+<li><strong>A escolha.</strong> Resiliência e tomada de decisão consciente. É o pilar que trabalha como a pessoa reage quando as coisas apertam.</li>
+<li><strong>A virada.</strong> Positividade e equilíbrio, para que a pressão do dia a dia não defina o humor e a qualidade do trabalho.</li>
+<li><strong>A chave mestra.</strong> O trabalho com o subconsciente, com práticas como visualização, meditação e ressignificação.</li>
+<li><strong>O legado.</strong> Propósito, autodisciplina e resultado, que é onde o desenvolvimento pessoal encontra a entrega para o cliente.</li>
+</ol>
+<p>O que mais pesou na nossa escolha foi o formato. Em vez de um evento de um dia, o In Company acompanha a empresa em ciclos, com encontros presenciais, relatório e devolutiva para a diretoria. Isso permite ajustar o conteúdo à realidade do time, em vez de aplicar uma apostila pronta.</p>
+<h2>Como está sendo na OxBrand</h2>
+<p>Começamos em outubro de 2026. Foram três encontros no primeiro ciclo, e o time concluiu o primeiro módulo, <strong>O Poder da Resiliência</strong>, ligado ao pilar da escolha.</p>
+<p>Escolhemos começar por resiliência de propósito. Numa agência, o dia ruim é inevitável: campanha que não entrega, cliente que muda o briefing na véspera, aprovação que trava. O que muda o resultado é o que cada pessoa faz depois desse momento. Trabalhar isso antes de qualquer outro tema dá ao time uma base comum para os módulos seguintes.</p>
+<p>O retorno do time foi positivo, e ele está registrado pelos próprios participantes, nos depoimentos publicados no Instagram da RYKI. O que mais nos interessa, porém, não é a avaliação do encontro, e sim o que aparece na operação nos próximos meses: como o time reage à pressão, como assume os clientes e como se comunica entre as áreas. É por isso que tratamos o programa como processo, e não como evento.</p>
+<h2>O que aprendemos até aqui sobre treinamento de equipe</h2>
+<p><strong>A diretoria precisa estar dentro.</strong> Treinamento que o time faz sozinho, enquanto a liderança assiste de fora, perde força no primeiro dia de volta à rotina. O que é discutido no encontro precisa aparecer nas reuniões, nas cobranças e nas decisões.</p>
+<p><strong>Combinar o que será medido antes de começar.</strong> Para os próximos módulos, pedimos à RYKI o que será analisado e um cronograma com encontros, relatório e devolutiva definidos com antecedência. Desenvolvimento humano também precisa de indicador, mesmo que ele não seja um número de painel.</p>
+<p><strong>Desenvolvimento é contínuo.</strong> Um módulo abre a conversa. A mudança de comportamento vem da repetição, do acompanhamento e da coerência entre o que se ensina e o que a empresa pratica.</p>
+<h2>Para quem esse tipo de programa faz sentido</h2>
+<p>Pela nossa experiência, faz sentido para empresas de serviço em que a qualidade da entrega depende diretamente das pessoas: agências, escritórios, clínicas, times comerciais. Também é um caminho para quem precisa olhar para a saúde mental do time de forma estruturada; a RYKI tem um programa específico para a prevenção de riscos psicossociais exigida pela <a href="https://www.rykialtaperformance.com.br/#nr1">NR-1</a>.</p>
+<p>Não é atalho. Se a empresa espera que um encontro resolva problema de gestão, vai se frustrar. Se entende que gente se desenvolve com método e tempo, encontra um parceiro sério.</p>
+<div class="callout"><p>A RYKI faz parte da rede de parceiros da OxBrand. Para conhecer os programas para empresas, visite <a href="https://www.rykialtaperformance.com.br/">rykialtaperformance.com.br</a>. Quer saber mais sobre quem somos e como trabalhamos? Conheça a <a href="/sobre">história da OxBrand</a> e as <a href="/carreiras">vagas abertas no nosso time</a>. Conteúdo publicado em dezembro de 2026.</p></div>
+`,
+    faq: [
+      { q: 'O que é treinamento de alta performance para equipes?', a: 'É um processo contínuo de desenvolvimento humano que trabalha clareza de direção, constância e execução no dia a dia do time. Diferente de uma palestra motivacional isolada, ele acompanha a empresa por meses, com encontros, acompanhamento e devolutiva para a liderança.' },
+      { q: 'O que é o RYKI Experience In Company?', a: 'É o programa da RYKI Mentoria para Alta Performance voltado ao desenvolvimento pessoal e organizacional dentro das empresas, com foco em liderança, equipe e cultura. O conteúdo é organizado em quatro pilares: a escolha, a virada, a chave mestra e o legado.' },
+      { q: 'Por que começar pelo módulo de resiliência?', a: 'Porque é a base para os demais temas. Em empresas de serviço, o dia difícil é inevitável, e o resultado depende do que cada pessoa faz depois dele. Trabalhar resiliência primeiro dá ao time uma linguagem comum para os módulos seguintes.' },
+      { q: 'Como medir o resultado de um treinamento de equipe?', a: 'Combinando antes o que será observado, com cronograma de encontros, relatório e devolutiva. Os sinais aparecem na operação: como o time reage à pressão, como assume responsabilidade pelos clientes e como as áreas se comunicam.' },
+    ],
+  },
 ]
 
 /** Texto puro (sem HTML) para calculo de tempo de leitura. */
