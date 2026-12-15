@@ -2,22 +2,24 @@ import { Target, Palette, FileText, BarChart2, Globe, Cpu, CheckCircle2 } from '
 import Image from 'next/image'
 import Link from 'next/link'
 
-// Grade de 10 colunas (desktop): logo normal ocupa 2, destaques (Kommo/Onvox) ocupam 3 = "1,5" cada.
+// Grade de 8 colunas no desktop: logo normal ocupa 2; Kommo e Onvox ocupam 3 e dividem a linha com a RYKI (3 + 3 + 2).
+// No mobile (4 colunas): logo normal ocupa 2 (dois por linha); Kommo, Onvox e RYKI ocupam a linha inteira.
 const partners = [
-  { src: '/images/partners/google.webp',         alt: 'Google Partner',                          span: 2 },
-  { src: '/images/partners/meta.webp',            alt: 'Meta Business Partner',                   span: 2 },
-  { src: '/images/partners/linkedin.webp',        alt: 'LinkedIn Marketing Partner',              span: 2 },
-  { src: '/images/partners/tiktok.webp',          alt: 'TikTok Marketing Partners',               span: 2 },
-  { src: '/images/partners/pinterest.webp',       alt: 'Pinterest Marketing Partners',            span: 2 },
-  { src: '/images/partners/rd.webp',              alt: 'RD Station',                              span: 2 },
-  { src: '/images/partners/kommo.webp',           alt: 'Kommo Partner',                           span: 3 },
-  { src: '/images/partners/onvox.webp',           alt: 'Onvox',                                   span: 3 },
-  { src: '/images/partners/semrush.webp',         alt: 'SEMrush Certified Agency Partner',        span: 2 },
-  { src: '/images/partners/activecampaign.webp',  alt: 'ActiveCampaign Platinum Agency Partner',  span: 2 },
-  { src: '/images/partners/nuvemshop.webp',       alt: 'Nuvemshop Partners',                      span: 2 },
-  { src: '/images/partners/clickup.webp',         alt: 'ClickUp Partner',                         span: 2 },
-  { src: '/images/partners/adobe.webp',           alt: 'Adobe Solution Partner',                  span: 2 },
-  { src: '/images/partners/umbler.webp',          alt: 'Umbler Prime Agência Parceira',           span: 2 },
+  { src: '/images/partners/google.webp', alt: 'Google Partner', cls: 'col-span-2' },
+  { src: '/images/partners/meta.webp', alt: 'Meta Business Partner', cls: 'col-span-2' },
+  { src: '/images/partners/linkedin.webp', alt: 'LinkedIn Marketing Partner', cls: 'col-span-2' },
+  { src: '/images/partners/tiktok.webp', alt: 'TikTok Marketing Partners', cls: 'col-span-2' },
+  { src: '/images/partners/kommo.webp', alt: 'Kommo Partner', cls: 'col-span-4 lg:col-span-3', big: true, href: 'https://www.kommo.com/br/' },
+  { src: '/images/partners/onvox.webp', alt: 'Onvox', cls: 'col-span-4 lg:col-span-3', big: true },
+  { src: '/images/partners/ryki.webp', alt: 'RYKI Mentoria para Alta Performance', cls: 'col-span-4 lg:col-span-2', href: 'https://rykialtaperformance.com.br/' },
+  { src: '/images/partners/pinterest.webp', alt: 'Pinterest Marketing Partners', cls: 'col-span-2' },
+  { src: '/images/partners/rd.webp', alt: 'RD Station', cls: 'col-span-2' },
+  { src: '/images/partners/semrush.webp', alt: 'SEMrush Certified Agency Partner', cls: 'col-span-2' },
+  { src: '/images/partners/activecampaign.webp', alt: 'ActiveCampaign Platinum Agency Partner', cls: 'col-span-2' },
+  { src: '/images/partners/nuvemshop.webp', alt: 'Nuvemshop Partners', cls: 'col-span-2' },
+  { src: '/images/partners/clickup.webp', alt: 'ClickUp Partner', cls: 'col-span-2' },
+  { src: '/images/partners/adobe.webp', alt: 'Adobe Solution Partner', cls: 'col-span-2' },
+  { src: '/images/partners/umbler.webp', alt: 'Umbler Prime Agência Parceira', cls: 'col-span-2' },
 ]
 
 const solutions = [
@@ -199,22 +201,21 @@ export function Solutions({ hideViewAll = false }: { hideViewAll?: boolean }) {
           </p>
 
           <div
-            className="grid grid-cols-6 lg:grid-cols-10 border-t border-l border-border"
+            className="grid grid-cols-4 lg:grid-cols-8 border-t border-l border-border"
             aria-label="Lista de parceiros certificados"
           >
             {partners.map((p) => {
               const isKommo = p.alt === 'Kommo Partner'
-              const big = p.span >= 3
-              const Wrapper = isKommo ? 'a' : 'div'
-              const wrapperProps = isKommo
-                ? { href: 'https://www.kommo.com/br/', target: '_blank', rel: 'noopener noreferrer' }
+              const big = Boolean(p.big)
+              const Wrapper = p.href ? 'a' : 'div'
+              const wrapperProps = p.href
+                ? { href: p.href, target: '_blank', rel: 'noopener noreferrer', 'aria-label': p.alt }
                 : {}
               return (
                 <Wrapper
                   key={p.alt}
                   {...wrapperProps}
-                  style={{ gridColumn: `span ${p.span}` }}
-                  className="group relative border-b border-r border-border flex flex-col items-center justify-center gap-2 px-8 py-8 bg-card/30 hover:bg-card transition-colors duration-200 overflow-hidden"
+                                    className={`${p.cls} group relative border-b border-r border-border flex flex-col items-center justify-center gap-2 px-8 py-8 bg-card/30 hover:bg-card transition-colors duration-200 overflow-hidden`}
                 >
                   <Image
                     src={p.src}
