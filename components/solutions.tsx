@@ -2,24 +2,24 @@ import { Target, Palette, FileText, BarChart2, Globe, Cpu, CheckCircle2 } from '
 import Image from 'next/image'
 import Link from 'next/link'
 
-// Grade de 8 colunas no desktop: logo normal ocupa 2; Kommo e Onvox ocupam 3 e dividem a linha com a RYKI (3 + 3 + 2).
-// No mobile (4 colunas): logo normal ocupa 2 (dois por linha); Kommo, Onvox e RYKI ocupam a linha inteira.
-const partners = [
-  { src: '/images/partners/google.webp', alt: 'Google Partner', cls: 'col-span-2' },
-  { src: '/images/partners/meta.webp', alt: 'Meta Business Partner', cls: 'col-span-2' },
-  { src: '/images/partners/linkedin.webp', alt: 'LinkedIn Marketing Partner', cls: 'col-span-2' },
-  { src: '/images/partners/tiktok.webp', alt: 'TikTok Marketing Partners', cls: 'col-span-2' },
-  { src: '/images/partners/kommo.webp', alt: 'Kommo Partner', cls: 'col-span-4 lg:col-span-3', big: true, href: 'https://www.kommo.com/br/' },
-  { src: '/images/partners/onvox.webp', alt: 'Onvox', cls: 'col-span-4 lg:col-span-3', big: true },
-  { src: '/images/partners/ryki.webp', alt: 'RYKI Mentoria para Alta Performance', cls: 'col-span-4 lg:col-span-2', href: 'https://rykialtaperformance.com.br/' },
-  { src: '/images/partners/pinterest.webp', alt: 'Pinterest Marketing Partners', cls: 'col-span-2' },
-  { src: '/images/partners/rd.webp', alt: 'RD Station', cls: 'col-span-2' },
-  { src: '/images/partners/semrush.webp', alt: 'SEMrush Certified Agency Partner', cls: 'col-span-2' },
-  { src: '/images/partners/activecampaign.webp', alt: 'ActiveCampaign Platinum Agency Partner', cls: 'col-span-2' },
-  { src: '/images/partners/nuvemshop.webp', alt: 'Nuvemshop Partners', cls: 'col-span-2' },
-  { src: '/images/partners/clickup.webp', alt: 'ClickUp Partner', cls: 'col-span-2' },
-  { src: '/images/partners/adobe.webp', alt: 'Adobe Solution Partner', cls: 'col-span-2' },
-  { src: '/images/partners/umbler.webp', alt: 'Umbler Prime Agência Parceira', cls: 'col-span-2' },
+// Grade de 5 colunas x 3 linhas no desktop (3 colunas x 5 linhas no mobile), todos os logos do mesmo tamanho.
+// Mantenha 15 logos (ou múltiplos de 15) para a grade fechar sem buraco.
+const partners: { src: string; alt: string; href?: string }[] = [
+  { src: '/images/partners/google.webp', alt: 'Google Partner' },
+  { src: '/images/partners/meta.webp', alt: 'Meta Business Partner' },
+  { src: '/images/partners/linkedin.webp', alt: 'LinkedIn Marketing Partner' },
+  { src: '/images/partners/tiktok.webp', alt: 'TikTok Marketing Partners' },
+  { src: '/images/partners/pinterest.webp', alt: 'Pinterest Marketing Partners' },
+  { src: '/images/partners/rd.webp', alt: 'RD Station' },
+  { src: '/images/partners/kommo.webp', alt: 'Kommo Partner', href: 'https://www.kommo.com/br/' },
+  { src: '/images/partners/onvox.webp', alt: 'Onvox' },
+  { src: '/images/partners/ryki.webp', alt: 'RYKI Mentoria para Alta Performance', href: 'https://rykialtaperformance.com.br/' },
+  { src: '/images/partners/semrush.webp', alt: 'SEMrush Certified Agency Partner' },
+  { src: '/images/partners/activecampaign.webp', alt: 'ActiveCampaign Platinum Agency Partner' },
+  { src: '/images/partners/nuvemshop.webp', alt: 'Nuvemshop Partners' },
+  { src: '/images/partners/clickup.webp', alt: 'ClickUp Partner' },
+  { src: '/images/partners/adobe.webp', alt: 'Adobe Solution Partner' },
+  { src: '/images/partners/umbler.webp', alt: 'Umbler Prime Agência Parceira' },
 ]
 
 const solutions = [
@@ -201,12 +201,11 @@ export function Solutions({ hideViewAll = false }: { hideViewAll?: boolean }) {
           </p>
 
           <div
-            className="grid grid-cols-4 lg:grid-cols-8 border-t border-l border-border"
+            className="grid grid-cols-3 lg:grid-cols-5 border-t border-l border-border"
             aria-label="Lista de parceiros certificados"
           >
             {partners.map((p) => {
               const isKommo = p.alt === 'Kommo Partner'
-              const big = Boolean(p.big)
               const Wrapper = p.href ? 'a' : 'div'
               const wrapperProps = p.href
                 ? { href: p.href, target: '_blank', rel: 'noopener noreferrer', 'aria-label': p.alt }
@@ -215,18 +214,18 @@ export function Solutions({ hideViewAll = false }: { hideViewAll?: boolean }) {
                 <Wrapper
                   key={p.alt}
                   {...wrapperProps}
-                                    className={`${p.cls} group relative border-b border-r border-border flex flex-col items-center justify-center gap-2 px-8 py-8 bg-card/30 hover:bg-card transition-colors duration-200 overflow-hidden`}
+                  className="group relative border-b border-r border-border flex flex-col items-center justify-center gap-2 px-4 sm:px-8 py-10 sm:py-8 bg-card/30 hover:bg-card transition-colors duration-200 overflow-hidden"
                 >
                   <Image
                     src={p.src}
                     alt={p.alt}
-                    width={big ? 320 : 180}
-                    height={big ? 96 : 64}
+                    width={180}
+                    height={64}
                     unoptimized
-                    className={`w-auto object-contain opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300 ${big ? 'h-20' : 'h-16'}`}
+                    className="w-auto object-contain opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300 h-12 sm:h-16"
                   />
                   {isKommo && (
-                    <span className="absolute bottom-3 left-0 right-0 text-center text-[11px] font-mono tracking-widest uppercase text-primary/70 group-hover:text-primary transition-colors duration-300">
+                    <span className="absolute bottom-3 left-0 right-0 px-2 text-center text-[9px] sm:text-[11px] leading-tight font-mono tracking-wider sm:tracking-widest uppercase text-primary/70 group-hover:text-primary transition-colors duration-300">
                       Top 5% parceiros no Brasil
                     </span>
                   )}
