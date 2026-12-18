@@ -113,6 +113,14 @@ const faqs = [
     a: 'A sede é em Mogi das Cruzes, no Helbor Concept, e atendemos todo o Alto Tietê: Suzano, Itaquaquecetuba, Poá, Ferraz de Vasconcelos, Arujá, Guararema e Santa Isabel. Também operamos contas nacionais e em 6 países. A vantagem para a empresa da região é reunião presencial quando fizer diferença.',
   },
   {
+    q: 'Gestor de tráfego freelancer ou agência de tráfego pago em Mogi das Cruzes?',
+    a: 'Um gestor de tráfego freelancer cuida bem da plataforma de anúncios. A agência entrega o que fica em volta dela e decide o resultado: rastreio do lead até a venda, página que converte, CRM no WhatsApp e leitura semanal com o comercial. Na OxBrand, a sua conta tem gestor de tráfego dedicado e o apoio de SEO, design e CRM da mesma equipe em Mogi.',
+  },
+  {
+    q: 'Vocês são agência de Google Ads em Mogi das Cruzes?',
+    a: 'Sim. Google Ads é o canal que mais traz cliente pronto para comprar em Mogi e no Alto Tietê: pesquisa, Performance Max e YouTube, com termos negativos que cortam busca de emprego, de curso e de concorrente. Rodamos Google e Meta juntos quando o negócio pede, sempre com o lead ligado ao CRM.',
+  },
+  {
     q: 'Preciso trocar meu site para anunciar?',
     a: 'Nem sempre, mas vale saber a verdade: site lento ou sem rastreio faz você pagar caro por um lead que se perde no caminho. Na leitura da conta a gente mede a página de destino e diz se ela sustenta a verba. Se não sustentar, o ajuste de página vem antes de aumentar investimento, não depois.',
   },
@@ -508,6 +516,22 @@ export default function TrafegoPagoMogiPage() {
               </div>
 
             </div>
+          </div>
+        </section>
+
+        {/* ── GESTOR DE TRÁFEGO EM MOGI ───────────────────────────────── */}
+        <section className="py-20 grid-bg border-b border-border">
+          <div className="max-w-3xl mx-auto px-6 flex flex-col gap-5">
+            <span className="mono-tag text-primary/70">Gestor de tráfego em Mogi das Cruzes</span>
+            <h2 className="text-3xl font-bold text-foreground text-balance">
+              Gestor de tráfego dedicado, com uma agência inteira por trás
+            </h2>
+            <p className="text-muted-foreground leading-relaxed">
+              Quem procura um gestor de tráfego em Mogi das Cruzes normalmente quer duas coisas: alguém que entenda de Google Ads e Meta Ads e alguém que responda rápido. Na OxBrand, cada conta tem um gestor de tráfego responsável, que conhece o seu negócio pelo nome, e uma equipe na mesma sala para o que o anúncio sozinho não resolve: página de destino, rastreio, criativo e CRM.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              Como agência de Google Ads em Mogi das Cruzes, começamos quase sempre pela pesquisa: é ali que está quem já quer comprar. Depois entram Performance Max, YouTube e Meta Ads para ampliar a demanda. A conta é lida toda semana com uma pergunta só: quanto custou cada cliente novo. Se você também precisa de um site que sustente a verba, veja <Link href="/criacao-de-sites-mogi-das-cruzes" className="text-primary hover:underline">criação de sites em Mogi das Cruzes</Link>; se a empresa é de Suzano, veja <Link href="/agencia-de-marketing-suzano" className="text-primary hover:underline">agência de marketing em Suzano</Link>.
+            </p>
           </div>
         </section>
 

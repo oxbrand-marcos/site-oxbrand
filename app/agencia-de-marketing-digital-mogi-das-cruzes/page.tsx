@@ -53,9 +53,9 @@ const servicos = [
     href: '/solucoes/assessoria-em-marketing',
   },
   {
-    titulo: 'Sites e Landing Pages',
-    desc: 'Rápidos, com rastreio desde o primeiro acesso. Site que não converte é despesa.',
-    href: '/solucoes/desenvolvimento-de-sites',
+    titulo: 'Criação de Sites em Mogi das Cruzes',
+    desc: 'Sites e landing pages rápidos, com SEO local e rastreio desde o primeiro acesso. Site que não converte é despesa.',
+    href: '/criacao-de-sites-mogi-das-cruzes',
   },
   {
     titulo: 'SEO, Google Maps e IA',
@@ -509,7 +509,7 @@ export default function LpMogiPage() {
 
             <h3 className="text-xl font-bold text-foreground mt-4">Cidades atendidas a partir da sede em Mogi</h3>
             <p>
-              A equipe que atende Mogi das Cruzes é a mesma que atende o resto do Alto Tietê. Em <strong className="text-foreground">Suzano</strong> e <strong className="text-foreground">Itaquaquecetuba</strong>, onde há muita indústria e comércio, o foco costuma ser geração de demanda B2B e tráfego local. Em <strong className="text-foreground">Arujá</strong> e <strong className="text-foreground">Santa Isabel</strong>, serviços e empresas de médio porte que querem sair da dependência de indicação. Em <strong className="text-foreground">Guararema</strong>, <strong className="text-foreground">Biritiba Mirim</strong> e <strong className="text-foreground">Salesópolis</strong>, turismo, gastronomia e comércio que dependem de aparecer no Maps. Em <strong className="text-foreground">Poá</strong> e <strong className="text-foreground">Ferraz de Vasconcelos</strong>, varejo e serviços de bairro que vivem de busca local.
+              A equipe que atende Mogi das Cruzes é a mesma que atende o resto do Alto Tietê. Em <a href="/agencia-de-marketing-suzano" className="text-primary hover:underline"><strong>Suzano</strong></a> e <strong className="text-foreground">Itaquaquecetuba</strong>, onde há muita indústria e comércio, o foco costuma ser geração de demanda B2B e tráfego local. Em <strong className="text-foreground">Arujá</strong> e <strong className="text-foreground">Santa Isabel</strong>, serviços e empresas de médio porte que querem sair da dependência de indicação. Em <strong className="text-foreground">Guararema</strong>, <strong className="text-foreground">Biritiba Mirim</strong> e <strong className="text-foreground">Salesópolis</strong>, turismo, gastronomia e comércio que dependem de aparecer no Maps. Em <strong className="text-foreground">Poá</strong> e <strong className="text-foreground">Ferraz de Vasconcelos</strong>, varejo e serviços de bairro que vivem de busca local.
             </p>
             <p>
               Para todas, o ponto de partida é o mesmo: um <a href="/diagnostico" className="text-primary hover:underline">diagnóstico gratuito</a> que mostra onde a demanda está escapando e quanto faz sentido investir. Se você quer entender valores antes de conversar, publicamos <a href="/blog/quanto-custa-uma-agencia-de-marketing-digital" className="text-primary hover:underline">quanto custa uma agência de marketing digital</a> com as faixas reais de mercado.

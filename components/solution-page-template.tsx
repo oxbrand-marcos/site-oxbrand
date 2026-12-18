@@ -77,6 +77,8 @@ export interface SolutionPageProps {
   faqItems?: { q: string; a: string }[]
   pageUrl?: string
   serviceType?: string
+  /** Cidades atendidas, vira areaServed no schema Service */
+  cities?: string[]
   relatedLinks?: { label: string; href: string }[]
   extraSection?: ReactNode
   beforeFooter?: ReactNode
@@ -104,6 +106,7 @@ export function SolutionPageTemplate({
   faqItems,
   pageUrl: pageUrlProp,
   serviceType,
+  cities,
   relatedLinks,
   extraSection,
   beforeFooter,
@@ -122,6 +125,7 @@ export function SolutionPageTemplate({
             description: pageDesc,
             url: pageUrl,
             serviceType: serviceType ?? breadcrumb,
+            cities,
           })),
         }}
       />
