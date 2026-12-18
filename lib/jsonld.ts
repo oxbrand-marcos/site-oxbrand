@@ -66,6 +66,8 @@ export function serviceSchema(opts: {
   description: string
   url: string
   serviceType: string
+  /** Cidades atendidas (páginas locais). Sem isso, areaServed = Brasil. */
+  cities?: string[]
 }) {
   return {
     '@context': 'https://schema.org',
@@ -79,10 +81,12 @@ export function serviceSchema(opts: {
       '@id': ORG_ID,
       name: 'OxBrand',
     },
-    areaServed: {
-      '@type': 'Country',
-      name: 'Brasil',
-    },
+    areaServed: opts.cities?.length
+      ? opts.cities.map((name) => ({ '@type': 'City', name }))
+      : {
+          '@type': 'Country',
+          name: 'Brasil',
+        },
     availableChannel: {
       '@type': 'ServiceChannel',
       serviceUrl: `${BASE_URL}${opts.url}`,

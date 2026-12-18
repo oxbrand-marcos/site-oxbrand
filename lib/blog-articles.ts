@@ -361,7 +361,7 @@ export const ARTICLES: Article[] = [
 </ul>
 <h2>Como a OxBrand trabalha com construtoras</h2>
 <p>Construção civil, incorporação e mercado imobiliário estão entre os segmentos que mais atendemos. A Walquiria Blaustein, sócia e COO da OxBrand, tem mais de dez anos de atuação no setor imobiliário. O trabalho junta tráfego pago por empreendimento, páginas de conversão, CRM com triagem no WhatsApp e relatório que vai do clique à assinatura.</p>
-<p>Conheça o nosso trabalho de <a href="/marketing-para-incorporadoras">marketing para incorporadoras</a> e de <a href="/marketing-imobiliario">marketing imobiliário</a>, ou agende um <a href="/diagnostico">diagnóstico gratuito</a> do seu funil de vendas.</p>
+<p>Conheça o nosso trabalho de <a href="/marketing-para-construtoras">marketing para construtoras</a>, de <a href="/marketing-para-incorporadoras">marketing para incorporadoras</a> e de <a href="/marketing-imobiliario">marketing imobiliário</a>, ou agende um <a href="/diagnostico">diagnóstico gratuito</a> do seu funil de vendas.</p>
 `,
   },
   {
@@ -1781,18 +1781,18 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'kommo-planos-e-precos',
-    metaTitle: 'Kommo planos e preços 2026: valores em dólar e em real',
-    metaDescription: 'Kommo em real: Básico cerca de R$ 115, Avançado R$ 172 e Pro R$ 258 por usuário/mês (US$ 20, 30 e 45). Ciclo de 6 meses, limites de leads e qual escolher.',
-    title: 'Kommo: planos e preços (e qual escolher para a sua empresa)',
+    metaTitle: 'Kommo planos e preços 2026: valores em reais + calculadora',
+    metaDescription: 'Quanto custa o Kommo em reais: Básico R$ 114,80, Avançado R$ 172,20 e Pro R$ 258,30 por usuário/mês. Calculadora do seu time, limites de cada plano e qual escolher.',
+    title: 'Kommo planos e preços 2026: valores em reais e qual escolher',
     subtitle: 'Quanto custa, quais são os planos e qual faz sentido para o seu tamanho de operação. O comparativo direto de quem é Top 5% parceiro Kommo no Brasil, sem empurrar o plano mais caro.',
     tag: 'CRM & Vendas',
     breadcrumb: 'CRM',
     dateISO: '2026-07-24',
-    updatedISO: '2026-12-14',
+    updatedISO: '2026-12-18',
     coverAlt: 'Comparativo de planos e preços do Kommo CRM',
     author: 'Marcos Blaustein',
     faq: [
-      { q: 'Quanto custa o Kommo?', a: 'Na tabela em português de novembro de 2026, o Kommo custa US$ 20 por usuário/mês no Básico, US$ 30 no Avançado e US$ 45 no Pro. O Empresarial é sob medida. Não existe pagamento mensal: a assinatura mínima é de 6 meses. Em real, depende da cotação do dólar.' },
+      { q: 'Quanto custa o Kommo?', a: 'Em reais, o Kommo custa cerca de R$ 114,80 por usuário/mês no Básico, R$ 172,20 no Avançado e R$ 258,30 no Pro (US$ 20, 30 e 45 na tabela em português, com o dólar a R$ 5,74). O Empresarial é sob medida. Não existe pagamento mensal: a assinatura mínima é de 6 meses.' },
       { q: 'Qual o melhor plano do Kommo?', a: 'Para a maioria das empresas que já vendem por WhatsApp, o plano Avançado é o ponto de equilíbrio entre automação e custo. Times pequenos começam bem no Básico; operações maduras vão para o Pro, e o Empresarial é sob medida.' },
       { q: 'O Kommo tem plano gratuito?', a: 'O Kommo trabalha com teste gratuito por tempo limitado, não com um plano gratuito permanente. Dá para testar antes de decidir, e é o que recomendamos, para o time sentir a ferramenta antes de contratar.' },
       { q: 'Quanto custa o Kommo em reais?', a: 'Com o dólar a R$ 5,74 (fechamento de 11 de dezembro de 2026), o Kommo sai por cerca de R$ 114,80 por usuário/mês no Básico, R$ 172,20 no Avançado e R$ 258,30 no Pro. No ciclo mínimo de 6 meses, isso dá R$ 688,80, R$ 1.033,20 e R$ 1.549,80 por usuário. O valor exato em real é fechado na contratação.' },
@@ -1804,7 +1804,7 @@ export const ARTICLES: Article[] = [
     bodyHtml: `
 <p class="lead">Se você chegou aqui, provavelmente já entendeu que precisa de um CRM integrado ao WhatsApp e o Kommo apareceu como opção. A dúvida agora é prática: quanto custa, quais são os planos e qual deles faz sentido para o seu tamanho de operação. Como somos Top 5% dos parceiros Kommo no Brasil, este é o comparativo que fazemos numa reunião, direto, sem empurrar o plano mais caro.</p>
 <p>Se você ainda está mapeando a ferramenta como um todo, o nosso <a href="/blog/kommo-crm-guia-completo">guia completo do Kommo</a> reúne o que é, como funciona e como implementar num lugar só.</p>
-<p><strong>Resposta direta:</strong> o Kommo tem quatro planos pagos, cobrados em dólar por usuário/mês: <strong>Básico a US$ 20</strong>, <strong>Avançado a US$ 30</strong>, <strong>Pro a US$ 45</strong> e <strong>Empresarial sob medida</strong> (tabela em português, novembro de 2026). Há teste gratuito de 14 dias e não existe plano grátis permanente.</p>
+<p><strong>Resposta direta:</strong> o Kommo custa, por usuário/mês, <strong>R$ 114,80 no Básico</strong> (US$ 20), <strong>R$ 172,20 no Avançado</strong> (US$ 30) e <strong>R$ 258,30 no Pro</strong> (US$ 45), com o dólar a R$ 5,74. O Empresarial é sob medida. A assinatura mínima é de 6 meses, há teste gratuito de 14 dias e não existe plano grátis permanente. Para o valor do seu time, use a calculadora no topo desta página.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Plano</th><th>Preço por usuário/mês (tabela Brasil)</th><th>Para quem serve</th></tr></thead>
 <tbody>
@@ -1870,7 +1870,7 @@ export const ARTICLES: Article[] = [
 <h2>Preço não é o que decide o resultado</h2>
 <p>Depois de implementar Kommo em dezenas de operações, a conclusão é sempre a mesma: o que separa quem cresce de quem desiste não é o plano contratado, é a configuração. Funil desenhado para o seu processo, automações que fazem sentido e um time treinado valem mais que qualquer recurso extra do plano premium.</p>
 <p>É por isso que, mais do que contratar o Kommo, o que muda o jogo é implementá-lo bem. Se você quer entender qual plano e qual configuração servem para a sua operação, essa é a conversa do nosso serviço de <a href="/solucoes/crm-kommo">CRM Kommo</a>. E se ainda está entendendo como o CRM se conecta ao WhatsApp, comece por <a href="/blog/crm-integrado-ao-whatsapp">este guia</a>.</p>
-<div class="callout"><p>Conteúdo atualizado em 14 de dezembro de 2026. Os planos e preços do Kommo mudam periodicamente; confira sempre os valores vigentes no site oficial do Kommo antes de decidir.</p></div>
+<div class="callout"><p>Conteúdo atualizado em 18 de dezembro de 2026. Os planos e preços do Kommo mudam periodicamente; confira sempre os valores vigentes no site oficial do Kommo antes de decidir.</p></div>
 <p>A OxBrand implementa o Kommo com método: o plano certo para o seu tamanho e a configuração que faz o time realmente usar. Somos uma <a href="/agencia-de-marketing-digital-mogi-das-cruzes">agência de marketing digital em Mogi das Cruzes</a>, Top 5% dos parceiros Kommo no Brasil, com atuação nacional. Agende um <a href="/diagnostico">diagnóstico gratuito</a>.</p>
 `,
   },
@@ -2523,7 +2523,7 @@ export const ARTICLES: Article[] = [
 <h2>O método OxBrand na construção civil</h2>
 <p>Atendemos construção civil, incorporadoras e mercado imobiliário desde a origem da agência. O segmento está entre os mais fortes das mais de 450 marcas que já passaram pela nossa operação, dentro dos <strong>R$ 258 milhões</strong> em faturamento gerado para clientes.</p>
 <p>A lógica do OX Growth Engineering se aplica inteira ao setor: direção estratégica (qual mercado, qual oferta, qual margem), estrutura de demanda (campanhas por intenção), estrutura de decisão (páginas e provas), estrutura de resultado (CRM mais comercial) e otimização contínua semanal.</p>
-<p>Sua construtora quer previsibilidade de demanda? Fazemos um <a href="/diagnostico">diagnóstico gratuito</a> da sua estrutura de captação, antes de falar de verba.</p>
+<p>Sua construtora quer previsibilidade de demanda? Veja como estruturamos o <a href="/marketing-para-construtoras">marketing para construtoras</a> ou peça um <a href="/diagnostico">diagnóstico gratuito</a> da sua estrutura de captação, antes de falar de verba.</p>
 `,
   },
   {

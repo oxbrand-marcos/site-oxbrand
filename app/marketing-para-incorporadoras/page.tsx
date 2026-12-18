@@ -52,6 +52,7 @@ export default function Page() {
         ],
       }}
       relatedLinks={[
+        { label: 'Marketing para construtoras', href: '/marketing-para-construtoras' },
         { label: 'Marketing imobiliário', href: '/marketing-imobiliario' },
         { label: 'Gestão de tráfego pago', href: '/solucoes/gestao-de-trafego-pago' },
         { label: 'CRM Kommo', href: '/solucoes/crm-kommo' },

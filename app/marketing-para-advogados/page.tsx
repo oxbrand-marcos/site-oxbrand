@@ -26,6 +26,11 @@ export default function Page() {
           <div className="max-w-3xl mx-auto px-6 flex flex-col gap-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-zinc-900">Marketing para advogados dentro das regras da OAB</h2>
             <p className="text-zinc-700 leading-relaxed">Marketing jurídico não é propaganda de serviço nem promessa de resultado. O marketing para advogados que estruturamos é baseado em autoridade e informação: conteúdo que esclarece dúvidas reais, presença digital sóbria e captação por relevância, sempre dentro do Provimento 205/2021 da OAB, sem mercantilização da advocacia nem captação indevida de clientela.</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-zinc-900 mt-6">Os quatro pilares do marketing para advogados</h2>
+            <p className="text-zinc-700 leading-relaxed"><strong>1. Ser encontrado por quem tem o problema.</strong> A maior parte dos clientes de um escritório começa com uma busca no Google: "advogado trabalhista em Mogi", "como funciona o inventário", "posso ser demitido estando de atestado". Páginas por área de atuação e artigos que respondem essas perguntas colocam o escritório na frente de quem precisa, sem abordagem ativa. Detalhamos o método em <a href="/blog/marketing-juridico" className="text-primary hover:underline">marketing jurídico</a>.</p>
+            <p className="text-zinc-700 leading-relaxed"><strong>2. Anunciar com moderação.</strong> O Provimento 205/2021 permite impulsionamento e anúncio no Google, desde que informativos e sem promessa de resultado. Bem feito, o anúncio leva o cliente para um conteúdo útil, não para uma oferta. Explicamos o que pode e o que não pode em <a href="/blog/google-ads-para-advogados" className="text-primary hover:underline">Google Ads para advogados</a> e em <a href="/blog/trafego-pago-para-advogados" className="text-primary hover:underline">tráfego pago para advogados</a>.</p>
+            <p className="text-zinc-700 leading-relaxed"><strong>3. Não perder o contato que chega.</strong> Escritório que demora a responder perde o cliente para o colega que respondeu antes. Um CRM ligado ao WhatsApp registra cada consulta, a área do Direito e o andamento até o contrato de honorários. Veja <a href="/blog/crm-para-advogados" className="text-primary hover:underline">CRM para advogados</a>.</p>
+            <p className="text-zinc-700 leading-relaxed"><strong>4. Reputação que se comprova.</strong> Identidade visual sóbria, site rápido, perfil no Google com avaliações e presença coerente nas redes. É o que o cliente confere antes de ligar. Fizemos isso, por exemplo, para o escritório BMR Advogados e para a Comissão de Direito Empresarial da OAB Mogi, cujos cases estão em <a href="/nossos-clientes" className="text-primary hover:underline">nossos clientes</a>.</p>
           </div>
         </section>
       }
@@ -58,9 +63,9 @@ export default function Page() {
         ],
       }}
       relatedLinks={[
-        { label: 'Inbound Marketing', href: '/solucoes/inbound-marketing' },
-        { label: 'Copywriting e Redação', href: '/solucoes/copywriting-e-redacao' },
-        { label: 'CRM Kommo', href: '/solucoes/crm-kommo' },
+        { label: 'Marketing jurídico', href: '/blog/marketing-juridico' },
+        { label: 'CRM para advogados', href: '/blog/crm-para-advogados' },
+        { label: 'Google Ads para advogados', href: '/blog/google-ads-para-advogados' },
         { label: 'Agência em Mogi das Cruzes', href: '/agencia-de-marketing-digital-mogi-das-cruzes' },
       ]}
       ctaHeading="Pronto para ser encontrado pelos clientes certos?"

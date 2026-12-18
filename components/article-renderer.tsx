@@ -11,6 +11,7 @@ import { ArticleSidebar } from '@/components/article-sidebar'
 import { blogPostingSchema, breadcrumbSchema, faqPageSchema, jsonLd } from '@/lib/jsonld'
 import { readingTime } from '@/lib/utils'
 import { RoasCalculator } from '@/components/roas-calculator'
+import { KommoPriceCalculator } from '@/components/kommo-price-calculator'
 import { type Article, ARTICLES, articleText, coverFor } from '@/lib/blog-articles'
 
 function formatDate(iso: string) {
@@ -96,6 +97,7 @@ export function ArticleRenderer({ article }: { article: Article }) {
                 <ArticleAuthor author={getAuthor(article.author)} />
 
                 {article.slug === 'como-calcular-roas' && <RoasCalculator />}
+                {article.slug === 'kommo-planos-e-precos' && <KommoPriceCalculator />}
 
                 <div className="article-body" dangerouslySetInnerHTML={{ __html: bodyWithIds }} />
 
